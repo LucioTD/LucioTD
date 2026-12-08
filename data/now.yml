@@ -1,0 +1,15 @@
+# Hand-edited. Statuses: BUILDING | SHIPPED | PAUSED
+# Keep it to 3-5 items. The build script stamps "last updated" automatically.
+items:
+  - name: "Theta"
+    what: "minimal staff plugin: web panel, Discord bot, Grim integration"
+    status: BUILDING
+    link: ""
+  - name: "ShieldStunFix"
+    what: "rewrite: lighter, every version from 1.21.x to 26.x"
+    status: BUILDING
+    link: "https://modrinth.com/plugin/shieldstunfix"
+  - name: "Yoink"
+    what: "desktop downloader, installer + portable builds"
+    status: SHIPPED
+    link: "https://github.com/LucioTD/Yoink"

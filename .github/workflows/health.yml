@@ -1,0 +1,28 @@
+name: health
+
+on:
+  schedule:
+    - cron: "41 7 * * 1"   # weekly, Monday
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  health:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --frozen --no-dev
+      - name: check images, links and data age
+        id: check
+        run: uv run --frozen --no-dev scripts/health.py --out health.md
+      - name: open an issue on failure
+        if: failure() && steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Profile health check failed" --body-file health.md --assignee "${GITHUB_REPOSITORY_OWNER}"

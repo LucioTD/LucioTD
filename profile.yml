@@ -1,0 +1,79 @@
+# Facts about me. Claude Code publishes ONLY entries with confirmed: true.
+# Set confirmed: true yourself, or answer at CHECKPOINT 1.
+
+identity:
+  display_name: { value: "Lucio", confirmed: true }
+  handle: { value: "LucioTD", confirmed: true }
+  location: { value: "Netherlands", confirmed: true }  # country only, no city
+  coordinates_label: { value: "", confirmed: true }  # none, by choice
+  pronouns: { value: "", confirmed: true }  # leave blank
+  role_line: { value: "plugins, security research, self-hosted infra", confirmed: true }
+  education: { value: "", confirmed: true }  # off, do not publish
+
+links:
+  discord_handle: { value: "Lucio.TD", confirmed: true }  # contact section
+  discord_user_id: { value: "", confirmed: true }   # kept out of the public repo (Lucio gives it again if Lanyard is ever built)
+  modrinth: { value: "https://modrinth.com/user/LucioTD", confirmed: true }  # 2026-12-08: user Lucio73 is 404; LucioTD is the live account
+  faceit_nickname: { value: "", confirmed: true }  # do not publish
+  website: { value: "https://luvex.dev", confirmed: true }
+
+focus_lines:   # rotating line, 3-4 entries, real and specific
+  - { value: "keeping ShieldStunFix alive across {shieldstunfix.game_versions_count} Minecraft versions", confirmed: true }   # filled from Modrinth at build time (18 on 2026-12-08)
+  - { value: "teaching a chess engine to make human mistakes", confirmed: true }
+  - { value: "Yoink: one downloader, 1800+ sites", confirmed: true }
+
+security_text:
+  value: |
+    Found a security issue in something I built? Message me on Discord before posting it anywhere public.
+    When I find one in someone else's software, I report it privately to the people who maintain it and give them time to ship a fix before anything goes public. I don't name what I've reported.
+  confirmed: true
+
+contact:
+  channels: [discord, website]   # Discord Lucio.TD, https://luvex.dev; nothing else
+  confirmed: true
+
+projects_shortlist:   # max 6 featured, in display order. repo = GitHub repo under the handle, modrinth = Modrinth slug
+  featured:
+    - { name: ShieldStunFix, modrinth: shieldstunfix }
+    - { name: Yoink, repo: Yoink }
+    - { name: mimic, repo: mimic }
+    - { name: PermConflictWatchdog, repo: PermConflictWatchdog, modrinth: perm-conflict-watchdog }
+    - { name: Aura, repo: Aura }
+    - { name: harvest, repo: harvest }
+  confirmed: true
+
+languages_exclude_repos: [LucioTD, Lucio73-collab]   # profile/meta repos, not code
+log_exclude_repos: [LucioTD, Lucio73-collab]
+
+stack:   # only what my repos prove or I confirm
+  languages: [Java, Python, JavaScript, TypeScript, Rust, Luau, C, Astro]   # proven by repos
+  platforms: [Paper, Folia, Purpur, Roblox]
+  infra: [Cloudflare, Docker, Raspberry Pi, Tailscale]
+  security: []   # none listed by Lucio
+  confirmed: true
+
+uses:   # /uses details. Only things seen in use or confirmed by Lucio. No hardware listed yet (pending Lucio).
+  items:
+    - "Windows 11, PowerShell and Git Bash"
+    - "Raspberry Pi for self-hosted services, Tailscale between machines, Docker, Cloudflare"
+    - "GitHub CLI, uv for Python, Claude Code"
+    - "Modrinth App as the Minecraft launcher"
+  confirmed: true
+
+sections:
+  uses_details: { enabled: true, confirmed: true }   # content pending; no personal info
+  security_details: { enabled: true, confirmed: true }   # stance + bug hunting, never target names
+  contact_details: { enabled: true, confirmed: true }
+
+credits:
+  banner_artist: { name: "", url: "", confirmed: true }   # no credits, Lucio 2026-12-08
+  avatar_artist: { name: "", url: "", confirmed: true }
+
+never_publish:
+  - city or coordinates
+  - education
+  - FACEIT nickname
+  - school name
+  - exact address or anything more precise than city
+  - names of systems I've reported vulnerabilities in
+  - real/legal name

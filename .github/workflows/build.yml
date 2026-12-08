@@ -1,0 +1,51 @@
+name: build
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # odd minute: top-of-hour jobs can be delayed or dropped
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/*.yml"
+      - "design/**"
+      - "scripts/**"
+      - "templates/**"
+      - "fonts/**"
+      - "pyproject.toml"
+      - "uv.lock"
+
+permissions: {}
+
+concurrency:
+  group: profile-build
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --frozen --no-dev
+      - name: fetch (keeps the last good cache if an API fails)
+        run: uv run --frozen --no-dev scripts/fetch.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - run: uv run --frozen --no-dev scripts/build.py
+      - run: uv run --frozen --no-dev scripts/lint_content.py
+      - run: uv run --frozen --no-dev scripts/contrast.py
+      - name: commit only real changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add -A README.md assets/generated data design/motifs.svg
+            git commit -m "chore(profile): refresh data [skip ci]"
+            git push
+          else
+            echo "nothing changed"
+          fi

@@ -1,0 +1,256 @@
+[
+ {
+  "_versions": [
+   {
+    "date_published": "2026-03-02T18:13:12.494348Z",
+    "downloads": 64,
+    "game_versions": [
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9"
+    ],
+    "loaders": [
+     "paper"
+    ],
+    "name": "EasyAcces",
+    "version_number": "1.0"
+   }
+  ],
+  "description": "A Minecraft Paper plugin that lets players open 19 different GUIs through commands with permission support.",
+  "downloads": 64,
+  "followers": 0,
+  "game_versions": [
+   "1.21",
+   "1.21.1",
+   "1.21.10",
+   "1.21.11",
+   "1.21.2",
+   "1.21.3",
+   "1.21.4",
+   "1.21.5",
+   "1.21.6",
+   "1.21.7",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "id": "1EgW4hWZ",
+  "loaders": [
+   "paper"
+  ],
+  "published": "2026-03-02T18:11:08.094301Z",
+  "slug": "easyaccess",
+  "source_url": null,
+  "title": "Easy Access",
+  "updated": "2026-03-02T18:13:12.494348Z"
+ },
+ {
+  "_versions": [
+   {
+    "date_published": "2026-03-01T13:53:49.927351Z",
+    "downloads": 628,
+    "game_versions": [
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9"
+    ],
+    "loaders": [
+     "paper"
+    ],
+    "name": "Mace Limit 1.0",
+    "version_number": "1.1"
+   },
+   {
+    "date_published": "2026-02-27T22:46:45.916138Z",
+    "downloads": 26,
+    "game_versions": [
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9"
+    ],
+    "loaders": [
+     "paper"
+    ],
+    "name": "Mace Limit 1.0",
+    "version_number": "1.0"
+   }
+  ],
+  "description": "Limits the Mace to a single server-wide instance with a custom crafting recipe and global announcements",
+  "downloads": 654,
+  "followers": 0,
+  "game_versions": [
+   "1.21",
+   "1.21.1",
+   "1.21.10",
+   "1.21.11",
+   "1.21.2",
+   "1.21.3",
+   "1.21.4",
+   "1.21.5",
+   "1.21.6",
+   "1.21.7",
+   "1.21.8",
+   "1.21.9"
+  ],
+  "id": "W0aZj1gT",
+  "loaders": [
+   "paper"
+  ],
+  "published": "2026-02-27T22:42:40.070141Z",
+  "slug": "mace-limit",
+  "source_url": null,
+  "title": "Mace Limit",
+  "updated": "2026-03-01T13:53:49.927351Z"
+ },
+ {
+  "_versions": [
+   {
+    "date_published": "2026-08-23T13:05:50.405106Z",
+    "downloads": 25,
+    "game_versions": [
+     "26.2"
+    ],
+    "loaders": [
+     "paper",
+     "purpur"
+    ],
+    "name": "Perm Conflict Watchdog 1.0.0",
+    "version_number": "1.0.0"
+   }
+  ],
+  "description": "Warns you when a second permissions plugin is installed next to LuckPerms, before your groups and prefixes start misbehaving. Silent when all is well.",
+  "downloads": 25,
+  "followers": 0,
+  "game_versions": [
+   "26.2"
+  ],
+  "id": "3mxPocjT",
+  "loaders": [
+   "paper",
+   "purpur"
+  ],
+  "published": "2026-08-23T12:52:06.637629Z",
+  "slug": "perm-conflict-watchdog",
+  "source_url": "https://github.com/Lucio73-collab/PermConflictWatchdog",
+  "title": "Perm Conflict Watchdog",
+  "updated": "2026-08-23T13:05:50.405106Z"
+ },
+ {
+  "_versions": [
+   {
+    "date_published": "2026-10-23T15:21:36.317449Z",
+    "downloads": 1610,
+    "game_versions": [
+     "1.20.6",
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9",
+     "26.1",
+     "26.1.1",
+     "26.1.2",
+     "26.2",
+     "26.3"
+    ],
+    "loaders": [
+     "folia",
+     "paper",
+     "purpur"
+    ],
+    "name": "ShieldStunFix 2.0.0",
+    "version_number": "2.0.0"
+   },
+   {
+    "date_published": "2026-02-23T09:30:21.163805Z",
+    "downloads": 3764,
+    "game_versions": [
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9"
+    ],
+    "loaders": [
+     "paper"
+    ],
+    "name": "Shieldstunfix",
+    "version_number": "1.0"
+   }
+  ],
+  "description": "Restores PvP shield stunning on Paper 1.20.6+ and Folia. One tiny jar, zero config.",
+  "downloads": 5375,
+  "followers": 3,
+  "game_versions": [
+   "1.20.6",
+   "1.21",
+   "1.21.1",
+   "1.21.10",
+   "1.21.11",
+   "1.21.2",
+   "1.21.3",
+   "1.21.4",
+   "1.21.5",
+   "1.21.6",
+   "1.21.7",
+   "1.21.8",
+   "1.21.9",
+   "26.1",
+   "26.1.1",
+   "26.1.2",
+   "26.2",
+   "26.3"
+  ],
+  "id": "G127GN7r",
+  "loaders": [
+   "folia",
+   "paper",
+   "purpur"
+  ],
+  "published": "2026-02-23T09:26:44.190912Z",
+  "slug": "shieldstunfix",
+  "source_url": null,
+  "title": "ShieldStunFix",
+  "updated": "2026-10-23T15:21:36.317449Z"
+ }
+]

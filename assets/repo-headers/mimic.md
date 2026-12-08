@@ -1,0 +1,1 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucioTD/LucioTD/main/assets/repo-headers/mimic-dark.svg"><img src="https://raw.githubusercontent.com/LucioTD/LucioTD/main/assets/repo-headers/mimic-light.svg" width="846" alt="mimic: A human-like UCI chess engine built on Maia-3. Human moves, human mistakes."></picture>

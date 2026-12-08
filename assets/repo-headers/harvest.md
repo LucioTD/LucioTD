@@ -1,0 +1,1 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LucioTD/LucioTD/main/assets/repo-headers/harvest-dark.svg"><img src="https://raw.githubusercontent.com/LucioTD/LucioTD/main/assets/repo-headers/harvest-light.svg" width="846" alt="harvest: Polite web scraper with a CLI and a local dashboard"></picture>
