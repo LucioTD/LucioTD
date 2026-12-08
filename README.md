@@ -32,7 +32,7 @@ Custom plugin work: [luvex.dev](https://luvex.dev).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/languages-light.svg"><img src="assets/generated/languages-light.svg" width="846" alt="Languages: JavaScript 56.7%, Python 24.7%, CSS 8.1%, HTML 4.4%, Rust 4.3%, Other 1.7%"></picture>
 
-<a href="https://github.com/LucioTD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/contrib-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/contrib-light.svg"><img src="assets/generated/contrib-light.svg" width="846" alt="Contribution grid, last 12 months: 106 contributions, peak 2026-10-16 with 15"></picture></a>
+<a href="https://github.com/LucioTD"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/contrib-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/contrib-light.svg"><img src="assets/generated/contrib-light.svg" width="846" alt="Contribution grid, last 12 months: 107 contributions, peak 2026-10-16 with 15"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/sec-stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/sec-stack-light.svg"><img src="assets/generated/sec-stack-light.svg" width="846" alt="05 / Stack"></picture>
 
@@ -66,6 +66,6 @@ When I find one in someone else's software, I report it privately to the people 
 Discord <kbd>Lucio.TD</kbd> · Web [luvex.dev](https://luvex.dev)
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/footer-light.svg"><img src="assets/generated/footer-light.svg" width="846" alt="Build stamp: Rev 2026.12 / build e99f343 / 2026-12-08 21:43 CET"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/footer-light.svg"><img src="assets/generated/footer-light.svg" width="846" alt="Build stamp: revision, build and time of the last data change"></picture>
 
 <a href="https://github.com/LucioTD/LucioTD">Source</a> · <a href="https://github.com/LucioTD/LucioTD/actions/workflows/build.yml">build log</a> · numbers refresh every 6 hours
