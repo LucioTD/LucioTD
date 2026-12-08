@@ -66,6 +66,6 @@ When I find one in someone else's software, I report it privately to the people 
 Discord <kbd>Lucio.TD</kbd> · Web [luvex.dev](https://luvex.dev)
 </details>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/footer-light.svg"><img src="assets/generated/footer-light.svg" width="846" alt="Build stamp: Rev 2026.12 / build 5ebdf62 / 2026-12-08 21:43 CET"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/generated/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/generated/footer-light.svg"><img src="assets/generated/footer-light.svg" width="846" alt="Build stamp: Rev 2026.12 / build e99f343 / 2026-12-08 21:43 CET"></picture>
 
 <a href="https://github.com/LucioTD/LucioTD">Source</a> · <a href="https://github.com/LucioTD/LucioTD/actions/workflows/build.yml">build log</a> · numbers refresh every 6 hours
