@@ -60,6 +60,6 @@ Custom plugin work: [{{ ctx.web.split('//')[-1] }}]({{ ctx.web }}).
 Discord <kbd>{{ ctx.discord }}</kbd> · Web [{{ ctx.web.split('//')[-1] }}]({{ ctx.web }})
 </details>
 {% endif %}
-{{ pic('footer', alt('footer-light.svg'), *dims['footer-light.svg']) }}
+{{ pic('footer', 'Build stamp: revision, build and time of the last data change', *dims['footer-light.svg']) }}
 
 <a href="https://github.com/{{ ctx.handle }}/{{ ctx.handle }}">Source</a> · <a href="https://github.com/{{ ctx.handle }}/{{ ctx.handle }}/actions/workflows/build.yml">build log</a> · numbers refresh every 6 hours
