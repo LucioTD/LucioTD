@@ -56,7 +56,7 @@
   "_versions": [
    {
     "date_published": "2026-03-01T13:53:49.927351Z",
-    "downloads": 645,
+    "downloads": 646,
     "game_versions": [
      "1.21",
      "1.21.1",
@@ -102,7 +102,7 @@
    }
   ],
   "description": "Limits the Mace to a single server-wide instance with a custom crafting recipe and global announcements",
-  "downloads": 673,
+  "downloads": 674,
   "followers": 0,
   "game_versions": [
    "1.21",
@@ -165,7 +165,7 @@
   "_versions": [
    {
     "date_published": "2026-10-23T15:21:36.317449Z",
-    "downloads": 2100,
+    "downloads": 2116,
     "game_versions": [
      "1.20.6",
      "1.21",
@@ -219,7 +219,7 @@
    }
   ],
   "description": "Restores PvP shield stunning on Paper 1.20.6+ and Folia. One tiny jar, zero config.",
-  "downloads": 5874,
+  "downloads": 5890,
   "followers": 3,
   "game_versions": [
    "1.20.6",
