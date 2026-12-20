@@ -165,7 +165,7 @@
   "_versions": [
    {
     "date_published": "2026-10-23T15:21:36.317449Z",
-    "downloads": 2183,
+    "downloads": 2216,
     "game_versions": [
      "1.20.6",
      "1.21",
@@ -196,7 +196,7 @@
    },
    {
     "date_published": "2026-02-23T09:30:21.163805Z",
-    "downloads": 3774,
+    "downloads": 3775,
     "game_versions": [
      "1.21",
      "1.21.1",
@@ -219,7 +219,7 @@
    }
   ],
   "description": "Restores PvP shield stunning on Paper 1.20.6+ and Folia. One tiny jar, zero config.",
-  "downloads": 5957,
+  "downloads": 5991,
   "followers": 3,
   "game_versions": [
    "1.20.6",
