@@ -159,9 +159,9 @@
   "projects": {
    "easyaccess": 67,
    "mace-limit": 678,
-   "perm-conflict-watchdog": 29,
-   "shieldstunfix": 6060
+   "perm-conflict-watchdog": 30,
+   "shieldstunfix": 6090
   },
-  "total": 6834
+  "total": 6865
  }
 ]
