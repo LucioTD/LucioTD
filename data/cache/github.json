@@ -1,7 +1,7 @@
 {
  "contributionsCollection": {
   "contributionCalendar": {
-   "totalContributions": 104,
+   "totalContributions": 107,
    "weeks": [
     {
      "contributionDays": [
@@ -2410,8 +2410,8 @@
        "weekday": 1
       },
       {
-       "contributionCount": 0,
-       "contributionLevel": "NONE",
+       "contributionCount": 3,
+       "contributionLevel": "FIRST_QUARTILE",
        "date": "2026-12-22",
        "weekday": 2
       }
@@ -2420,7 +2420,7 @@
    ]
   },
   "restrictedContributionsCount": 37,
-  "totalCommitContributions": 51,
+  "totalCommitContributions": 53,
   "totalIssueContributions": 4,
   "totalPullRequestContributions": 3,
   "totalPullRequestReviewContributions": 0
@@ -2429,6 +2429,37 @@
  "login": "LucioTD",
  "repositories": {
   "nodes": [
+   {
+    "createdAt": "2026-12-22T22:24:51Z",
+    "description": "Fixes attribute swapping on Paper, Purpur and Folia. Breach swap, mace swap and spear lunge swap hit like vanilla again. ",
+    "forkCount": 0,
+    "homepageUrl": null,
+    "isArchived": false,
+    "languages": {
+     "edges": [
+      {
+       "node": {
+        "name": "Java"
+       },
+       "size": 4283
+      }
+     ]
+    },
+    "licenseInfo": {
+     "spdxId": "MIT"
+    },
+    "name": "SwapFix",
+    "primaryLanguage": {
+     "name": "Java"
+    },
+    "pushedAt": "2026-12-22T22:26:53Z",
+    "releases": {
+     "nodes": [],
+     "totalCount": 0
+    },
+    "stargazerCount": 0,
+    "url": "https://github.com/LucioTD/SwapFix"
+   },
    {
     "createdAt": "2026-09-05T18:33:25Z",
     "description": "Windows desktop downloader for video and audio from 1800+ sites. Highest quality by default, compress to a target size, convert formats. Built on yt-dlp and FFmpeg with a native Fluent UI.",
