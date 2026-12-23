@@ -56,7 +56,7 @@
   "_versions": [
    {
     "date_published": "2026-03-01T13:53:49.927351Z",
-    "downloads": 650,
+    "downloads": 652,
     "game_versions": [
      "1.21",
      "1.21.1",
@@ -102,7 +102,7 @@
    }
   ],
   "description": "Limits the Mace to a single server-wide instance with a custom crafting recipe and global announcements",
-  "downloads": 678,
+  "downloads": 680,
   "followers": 0,
   "game_versions": [
    "1.21",
@@ -132,7 +132,7 @@
   "_versions": [
    {
     "date_published": "2026-08-23T13:05:50.405106Z",
-    "downloads": 30,
+    "downloads": 31,
     "game_versions": [
      "26.2"
     ],
@@ -145,7 +145,7 @@
    }
   ],
   "description": "Warns you when a second permissions plugin is installed next to LuckPerms, before your groups and prefixes start misbehaving. Silent when all is well.",
-  "downloads": 30,
+  "downloads": 31,
   "followers": 0,
   "game_versions": [
    "26.2"
@@ -165,7 +165,7 @@
   "_versions": [
    {
     "date_published": "2026-10-23T15:21:36.317449Z",
-    "downloads": 2359,
+    "downloads": 2390,
     "game_versions": [
      "1.20.6",
      "1.21",
@@ -196,7 +196,7 @@
    },
    {
     "date_published": "2026-02-23T09:30:21.163805Z",
-    "downloads": 3781,
+    "downloads": 3782,
     "game_versions": [
      "1.21",
      "1.21.1",
@@ -219,7 +219,7 @@
    }
   ],
   "description": "Restores PvP shield stunning on Paper 1.20.6+ and Folia. One tiny jar, zero config.",
-  "downloads": 6140,
+  "downloads": 6172,
   "followers": 3,
   "game_versions": [
    "1.20.6",
