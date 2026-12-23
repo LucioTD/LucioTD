@@ -163,5 +163,16 @@
    "shieldstunfix": 6115
   },
   "total": 6890
+ },
+ {
+  "date": "2026-12-23",
+  "followers": 3,
+  "projects": {
+   "easyaccess": 67,
+   "mace-limit": 678,
+   "perm-conflict-watchdog": 30,
+   "shieldstunfix": 6126
+  },
+  "total": 6901
  }
 ]
