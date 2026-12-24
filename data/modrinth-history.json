@@ -179,11 +179,9 @@
   "date": "2026-12-24",
   "followers": 3,
   "projects": {
-   "easyaccess": 67,
-   "mace-limit": 683,
-   "perm-conflict-watchdog": 31,
-   "shieldstunfix": 6191
+   "mace-limit": 685,
+   "shieldstunfix": 6224
   },
-  "total": 6972
+  "total": 6909
  }
 ]
