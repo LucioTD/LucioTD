@@ -219,5 +219,14 @@
    "shieldstunfix": 6443
   },
   "total": 7137
+ },
+ {
+  "date": "2026-12-29",
+  "followers": 3,
+  "projects": {
+   "mace-limit": 697,
+   "shieldstunfix": 6464
+  },
+  "total": 7161
  }
 ]
